@@ -1,0 +1,125 @@
+body {
+  font-family: "Hiragino Sans", sans-serif;
+  background: #bfbfbf url('https://www.transparenttextures.com/patterns/concrete-wall.png');
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+header {
+  background: linear-gradient(#8c8c8c, #6f6f6f);
+  color: white;
+  text-align: center;
+  padding: 25px 0;
+  font-size: 2em;
+  font-weight: bold;
+  letter-spacing: 0.05em;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+  box-shadow: inset 0 2px 6px rgba(255,255,255,0.2),
+              inset 0 -2px 6px rgba(0,0,0,0.35);
+  border-bottom: 5px solid #555;
+}
+
+main {
+  width: 90%;
+  max-width: 800px;
+  background: #e9e9e9;
+  margin: 30px auto;
+  border-radius: 10px;
+  box-shadow: 0 0 12px rgba(0,0,0,0.18);
+  padding: 20px 28px;
+}
+
+.post-form {
+  background: #fff;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+  margin-bottom: 25px;
+}
+
+.post-form input,
+.post-form textarea {
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 1em;
+}
+
+.post-form button {
+  background: #3b7ddd;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.post-form button:hover {
+  background: #285db0;
+}
+
+.post-list h2 {
+  border-bottom: 2px solid #999;
+  color: #333;
+  padding-bottom: 6px;
+}
+
+.post-list ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.post-list li {
+  background: #fff;
+  border-radius: 8px;
+  padding: 12px 14px;
+  margin: 12px 0;
+  box-shadow: inset 0 0 4px rgba(0,0,0,0.06);
+}
+
+.post-header {
+  display: flex;
+  justify-content: space-between;
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+.post-header .date {
+  font-size: 0.9em;
+  color: #666;
+}
+
+footer {
+  background: #333;
+  color: #fff;
+  padding: 24px;
+  font-size: 0.95em;
+  margin-top: 20px;
+}
+
+footer h3 {
+  color: #ffd54d;
+  margin-top: 0;
+  text-align: center;
+}
+
+footer ul {
+  list-style: disc;
+  padding-left: 24px;
+  margin: 12px 0;
+}
+
+footer li {
+  margin: 6px 0;
+}
+
+footer .disclaimer {
+  color: #ff9b9b;
+  border-top: 1px solid #777;
+  padding-top: 10px;
+  font-size: 0.85em;
+  text-align: center;
+}
